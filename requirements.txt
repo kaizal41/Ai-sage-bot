@@ -1,0 +1,4 @@
+flask
+groq
+python-telegram-bot
+gunicorn
